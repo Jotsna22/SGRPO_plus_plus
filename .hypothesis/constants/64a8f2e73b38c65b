@@ -1,0 +1,4 @@
+# file: /Users/jotsna/simple_GRPO/s_grpo_plus_plus/phase1_bridge.py
+# hypothesis_version: 6.141.1
+
+['--checkpoint_path', '--steps', 'SGRPOConfig', 'cpu', 'grpo_ref_split.py', 'simple_grpo_v1', 'state_dict']

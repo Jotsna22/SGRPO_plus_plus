@@ -1,0 +1,4 @@
+# file: /Users/jotsna/simple_GRPO/s_grpo_plus_plus/metrics.py
+# hypothesis_version: 6.141.1
+
+['=', 'a', 'early_exit_fraction', 'early_exit_mean_step', 'eval', 'final_pass_at_1', 'final_step', 'max_token_fraction', 'mean_policy_loss', 'mean_probe_precision', 'mean_reward', 'mean_token_length', 'pass_at_1', 'phase', 'policy_loss', 'probe_precision', 'seed', 'step', 'summary', 'token_reduction_rate', 'total_evals', 'total_steps', 'type', 'utf-8']

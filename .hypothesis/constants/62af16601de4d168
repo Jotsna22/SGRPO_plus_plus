@@ -1,0 +1,4 @@
+# file: /Users/jotsna/simple_GRPO/s_grpo_plus_plus/config.py
+# hypothesis_version: 6.141.1
+
+[0.0, 0.3, 0.5, 0.7, 1.0, 200, 500, 1000, 2048, 6144, ', ', 'A0', 'A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'code', 'math', 'sgrpo_log.jsonl', 'use_confidence_probe', 'use_serial_rollout']

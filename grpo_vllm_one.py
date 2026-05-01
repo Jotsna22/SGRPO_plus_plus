@@ -20,7 +20,7 @@ save_steps = 200
 compute_gen_logps = True
 clip_param = 0.2
 ref_server = "http://localhost:59875"
-from ref_server import tensor_to_bytes, bytes_to_tensor, make_bytes_list, bytes_list_to_list
+from simple_GRPO.ref_server import tensor_to_bytes, bytes_to_tensor, make_bytes_list, bytes_list_to_list
 
 ds_config = {
     "train_micro_batch_size_per_gpu": train_batch_size,

@@ -8,8 +8,8 @@ import torch.multiprocessing as mp
 from tqdm import tqdm
 import wandb,traceback
 import pdb
-from config import train_config, ds_config
-from ref_server import tensor_to_bytes, bytes_to_tensor, make_bytes_list, bytes_list_to_list
+from simple_GRPO.Auto_Program.config import train_config, ds_config
+from simple_GRPO.Auto_Program.ref_server import tensor_to_bytes, bytes_to_tensor, make_bytes_list, bytes_list_to_list
 from transformers import GenerationConfig
 
 os.environ['TOKENIZERS_PARALLELISM'] = 'true'

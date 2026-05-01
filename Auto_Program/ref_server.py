@@ -1,7 +1,7 @@
 
 import json, os, shutil, re, random, io, time
 import torch
-from config import train_config
+from simple_GRPO.Auto_Program.config import train_config
 
 def tensor_to_bytes(t):
     buffer = io.BytesIO()

@@ -1,0 +1,4 @@
+# file: /Users/jotsna/simple_GRPO/s_grpo_plus_plus/multi_seed.py
+# hypothesis_version: 6.141.1
+
+[0.0, 123, 'mean_reward', 'mean_token_length', 'pass_at_1', 'policy_loss', 'probe_precision', 'reward', 'seeds', 'token_length', 'token_reduction_rate']

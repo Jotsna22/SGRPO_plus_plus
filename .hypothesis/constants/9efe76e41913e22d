@@ -1,0 +1,4 @@
+# file: /Users/jotsna/simple_GRPO/s_grpo_plus_plus/trainer.py
+# hypothesis_version: 6.141.1
+
+[0.0, 0.5, 768, '.', '[IND]', 'code', 'completion', 'config.hidden_size', 'ground_truth', 'h_norm', 'hidden', 'hidden_size', 'joint', 'list[dict] | None', 'model', 'optimizer', 'optimizer_state_dict', 'p_ind', 'pass_at_1', 'phase', 'policy_loss', 'policy_state_dict', 'positive_count', 'probe_loss', 'probe_precision', 'probe_state_dict', 'probe_target', 'step', 'str | None', 'tau', 'tests', 'token_count', 'total_loss', 'use_confidence_probe', 'use_serial_rollout', 'warm_up', 'warmup_done']

@@ -1,0 +1,4 @@
+# file: /Users/jotsna/simple_GRPO/s_grpo_plus_plus/checkpointing.py
+# hypothesis_version: 6.141.1
+
+['cpu', 'optimizer_state_dict', 'phase', 'policy_state_dict', 'probe_state_dict', 'step', 'tau', 'version', 'warmup_done']
